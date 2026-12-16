@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>DUCK vs DUCK</title>
+<meta name="claude:search" content="DUCK vs DUCK web game: 3v3 top-view duck arena battle with equipment skills, petit duck buffs, lobby, customize, inventory, gacha shop">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+@font-face { font-family: "Jua"; src: url("jua.woff2") format("woff2"); font-display: block; }
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #f3c56b; }
+#app { position: fixed; inset: 0; user-select: none; -webkit-user-select: none; touch-action: none; }
+#app canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 18px;
+  font-family: "Jua", sans-serif; color: #3a2440; background: linear-gradient(#8fd3ff, #f8d79a); font-size: 42px; z-index: 10; }
+#loading .egg { width: 54px; height: 68px; border-radius: 50% 50% 46% 46% / 60% 60% 40% 40%; background: #fff; border: 5px solid #3a2440; animation: wob 0.8s ease-in-out infinite alternate; }
+@keyframes wob { from { transform: rotate(-12deg); } to { transform: rotate(12deg) translateY(-6px); } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="loading"><div class="egg"></div><div>DUCK vs DUCK</div></div>
+<script src="game.js"></script>
+</body>
+</html>
